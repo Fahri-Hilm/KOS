@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev --turbopack",
-  "build": "prisma generate && next build --no-lint --turbopack",
+    "build": "prisma generate && next build --no-lint --turbopack",
     "start": "next start",
     "lint": "eslint",
     "postinstall": "prisma generate"
@@ -17,7 +17,7 @@
     "bcryptjs": "^3.0.2",
     "cloudinary": "^2.7.0",
     "date-fns": "^4.1.0",
-    "next": "15.5.5",
+    "next": "15.5.9",
     "next-auth": "^5.0.0-beta.29",
     "prisma": "^6.17.1",
     "react": "19.1.0",
